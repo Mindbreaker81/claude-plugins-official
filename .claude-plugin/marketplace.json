@@ -1279,7 +1279,7 @@
         "url": "https://github.com/databricks/databricks-agent-skills.git",
         "path": "plugins/databricks/claude",
         "ref": "main",
-        "sha": "c1964266c7aa6063d89036691d0594420ffa0129"
+        "sha": "dc5054971d6629e6617a69f5b9451c7907b131e4"
       },
       "homepage": "https://developers.databricks.com/"
     },
